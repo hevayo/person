@@ -1,0 +1,8 @@
+[package]
+org = "jo"
+name = "person"
+version = "0.1.0"
+title = "person"
+
+[build-options]
+sticky = true
